@@ -5,7 +5,7 @@ const userSchema = new mongoose.Schema({
   name: { type: String, required: true },
   role: { type: String, enum: ["student", "faculty", "admin"], required: true },
   password: { type: String, required: true },
-  mustChangePassword: { type: Boolean, default: true },
+  mustChangePassword: { type: Boolean, default: false },
   email: { type: String },
   phone: { type: String },
   // Reference to the actual student/faculty document

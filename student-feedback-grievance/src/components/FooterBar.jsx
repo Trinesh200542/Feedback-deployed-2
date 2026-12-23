@@ -283,7 +283,7 @@ const FooterBar = () => {
         </FooterSection>
 */}
         <FooterSection variants={itemVariants}>
-          <FooterTitle>Our Team</FooterTitle>
+          <FooterTitle>Team - Version 1</FooterTitle>
           <TeamMembersGrid>
             {teamMembers.map((member, index) => (
               <TeamMember

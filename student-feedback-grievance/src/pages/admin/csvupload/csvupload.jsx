@@ -124,7 +124,7 @@ const CSVUpload = ({ onUploadSuccess }) => {
     let template = "";
     let filename = "";
     if (uploadType === "student") {
-      template = `id,name,batch,joined_year\n`;
+      template = `id,name,batch,joined_year,"password"\n`;
       filename = "student_template.csv";
     } else {
       template = `id,name,email,designation\n`;
@@ -531,7 +531,7 @@ const CSVUpload = ({ onUploadSuccess }) => {
               {uploadType === "student" ? (
                 <>
                   <li>
-                    CSV file should contain columns: <strong>id</strong> (unique student ID), name, current_semester, batch, joined_year
+                    CSV file should contain columns: <strong>id</strong> (unique student ID), name, current_semester, batch, joined_year, password
                   </li>
                   <li><strong>id</strong> is the unique identifier for each student. Do not use email as id.</li>
                   <li>Each subsequent row should contain student data</li>

@@ -1138,11 +1138,11 @@ const generateAllFacultyReport = async (academicYearInput) => {
 
     // Step 2: Fetch faculty assignments
     
-    const assignments = await apiAxios()
+    let assignments = await apiAxios()
   .get(`/assignments/faculty/${faculty._id}`)
   .then(res => res.data);
 
-    
+   assignments = assignments.filter((assignment) => assignment.academic_year === academicYearInput);    
     const tableRows = [];
     let total = 0;
     let count = 0;

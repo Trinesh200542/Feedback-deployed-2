@@ -366,6 +366,7 @@ const FeedbackPage = () => {
 
       // Check feedback status for each course
       const statusMap = {};
+      
       for (const course of courseList) {
         try {
           const studentId = currentUser?.studentRef || currentUser?._id;
@@ -390,7 +391,7 @@ const FeedbackPage = () => {
 
       const isFeedbackGiven = Object.values(statusMap).every((s) => s === true);
 
-      if (courseList.length > 0) {
+      if (courseList.length > 0 && (selectedSemester === currentUser?.current_semester)) {
         try {
           const studentId = currentUser?.studentRef || currentUser?._id;
           if (!studentId) {
